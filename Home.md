@@ -1,0 +1,2 @@
+## Welcome to the GPT Engineer Wiki!
+This wiki will answer most of your questions. If it doesn't answer one of your questions, just fill and issue, and if the answer is found, it will be added to this wiki.
